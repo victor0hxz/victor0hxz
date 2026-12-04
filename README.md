@@ -15,14 +15,14 @@ I'm a developer based in Brazil, focused on **software development, backend syst
 
 I enjoy working across the application and infrastructure layers: building web apps and Discord integrations, administering Linux servers, configuring network services and troubleshooting production-like environments.
 
-Currently studying **Systems Development** at Grau Técnico and completing a **Computer & Network Installation and Repair apprenticeship** at SENAI.
+Completed **Systems Development** at Grau Técnico and the **Computer & Network Installation and Repair** training at SENAI. Both programs ran from **September 2025 to November 2026** and are now concluded.
 
 **Career focus:** backend / full stack development, infrastructure, Linux, networking and technical support. **Remote preferred**, open to hybrid and on-site opportunities.
 
 <details>
 <summary><b>Sobre mim — português</b></summary>
 <br />
-Sou desenvolvedor em formação nas áreas de software e infraestrutura de TI. Tenho experiência prática com servidores Linux e Windows, hospedagem, redes, bancos de dados e bots para Discord. Atuei com serviços autônomos remunerados em 2025 e desenvolvo projetos próprios, incluindo uma plataforma SaaS. Busco vagas de estágio ou júnior, com preferência pelo trabalho remoto e abertura para oportunidades híbridas e presenciais.
+Sou desenvolvedor com formação em software e infraestrutura de TI. Concluí os estudos de Desenvolvimento de Sistemas no Grau Técnico e a formação em Instalação e Reparação de Computadores e Redes no SENAI, no período de setembro de 2025 a novembro de 2026. Tenho experiência prática com servidores Linux e Windows, hospedagem, redes, bancos de dados e bots para Discord. Atuei com serviços autônomos remunerados em 2025 e desenvolvo projetos próprios, incluindo uma plataforma SaaS. Busco vagas de estágio ou júnior, com preferência pelo trabalho remoto e abertura para oportunidades híbridas e presenciais.
 </details>
 
 ## Featured work
