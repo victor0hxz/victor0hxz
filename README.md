@@ -15,7 +15,7 @@ I'm a developer based in Brazil, focused on **software development, backend syst
 
 I enjoy working across the application and infrastructure layers: building web apps and Discord integrations, administering Linux servers, configuring network services and troubleshooting production-like environments.
 
-Completed **Systems Development** at Grau Técnico and the **Computer & Network Installation and Repair** training at SENAI. Both programs ran from **September 2025 to November 2026** and are now concluded.
+Completed **Computer & Network Installation and Repair** training at SENAI. Both programs ran from **September 2025 to November 2026** and are now concluded.
 
 **Career focus:** backend / full stack development, infrastructure, Linux, networking and technical support. **Remote preferred**, open to hybrid and on-site opportunities.
 
