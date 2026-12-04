@@ -22,7 +22,7 @@ Completed **Systems Development** at Grau Técnico and the **Computer & Network 
 <details>
 <summary><b>Sobre mim — português</b></summary>
 <br />
-Sou desenvolvedor com formação em software e infraestrutura de TI. Concluí os estudos de Desenvolvimento de Sistemas no Grau Técnico e a formação em Instalação e Reparação de Computadores e Redes no SENAI, no período de setembro de 2025 a novembro de 2026. Tenho experiência prática com servidores Linux e Windows, hospedagem, redes, bancos de dados e bots para Discord. Atuei com serviços autônomos remunerados em 2025 e desenvolvo projetos próprios, incluindo uma plataforma SaaS. Busco vagas de estágio ou júnior, com preferência pelo trabalho remoto e abertura para oportunidades híbridas e presenciais.
+Sou desenvolvedor com formação em software e infraestrutura de TI. Concluí o estudo e a formação em Instalação e Reparação de Computadores e Redes no SENAI, no período de setembro de 2025 a novembro de 2026. Tenho experiência prática com servidores Linux e Windows, hospedagem, redes, bancos de dados e bots para Discord. Atuei com serviços autônomos remunerados em 2025 e desenvolvo projetos próprios, incluindo uma plataforma SaaS. Busco vagas de estágio ou júnior, com preferência pelo trabalho remoto e abertura para oportunidades híbridas e presenciais.
 </details>
 
 ## Featured work
